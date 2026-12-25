@@ -40,7 +40,7 @@
 <img width="419" height="306" alt="KamiSage menu-hola-button" src="https://github.com/user-attachments/assets/9197ccd1-0a95-46d9-b496-173aaea7ad98" />
 
 4) Enter '/AdivinaNumero' in any supergroup thread or directly to the bot's chat to start the guessing game. See some game outputs below.
-<img width="408" height="386" alt="KamiSage - AdivinaNumero 1" src="https://github.com/user-attachments/assets/affeb5ab-72a7-4d3f-bcda-17a34813a62d" />
+<img width="411" height="382" alt="KamiSage - AdivinaNumero 1" src="https://github.com/user-attachments/assets/60ac0f4b-834f-480d-ba98-65b0d31cec2b" />
 <img width="415" height="262" alt="KamiSage - AdivinaNumero 2" src="https://github.com/user-attachments/assets/38b21a5a-6bc8-49ed-9c0a-8d6eb9dd7cb5" />
 <img width="415" height="245" alt="KamiSage - AdivinaNumero 3" src="https://github.com/user-attachments/assets/025268b3-cf0f-4c84-a3be-b9c2d362591e" />
 <img width="430" height="400" alt="KamiSage - AdivinaNumero 4" src="https://github.com/user-attachments/assets/0204e1c5-2d55-4b76-8702-a4e44a2ed8f5" />
