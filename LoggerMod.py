@@ -31,7 +31,7 @@ logging.config.dictConfig({
         "file":{
 
             "class": "logging.FileHandler",
-            "filename": "/home/david/david/Archivos Bash/Logs/KamiSageLogs.log",
+            "filename": "KamiSageLogs.log",
             "mode": "w",
             "formatter": "std",
             "encoding": "utf-8"
