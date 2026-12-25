@@ -31,12 +31,19 @@
 > **Some usage examples**
 
 1) In any supergroup thread type '/hola' while the bot is active. See below.
+<img width="432" height="196" alt="KamiSage Hola" src="https://github.com/user-attachments/assets/31c4ee0d-22c3-4d80-86e3-6fb9ec962e00" />
 
 
 2) You can do the same by using '/menu' command and click on 'Hola' button. See below.
+<img width="435" height="270" alt="Kamisage menu" src="https://github.com/user-attachments/assets/9a6a44df-3ec7-49ae-96bf-21b70b84806f" />
 
+<img width="419" height="306" alt="KamiSage menu-hola-button" src="https://github.com/user-attachments/assets/9197ccd1-0a95-46d9-b496-173aaea7ad98" />
 
-3) Enter '/AdivinaNumero' in any supergroup thread or directly to the bot's chat to start the guessing game. See some game outputs below.
+4) Enter '/AdivinaNumero' in any supergroup thread or directly to the bot's chat to start the guessing game. See some game outputs below.
+<img width="408" height="386" alt="KamiSage - AdivinaNumero 1" src="https://github.com/user-attachments/assets/affeb5ab-72a7-4d3f-bcda-17a34813a62d" />
+<img width="415" height="262" alt="KamiSage - AdivinaNumero 2" src="https://github.com/user-attachments/assets/38b21a5a-6bc8-49ed-9c0a-8d6eb9dd7cb5" />
+<img width="415" height="245" alt="KamiSage - AdivinaNumero 3" src="https://github.com/user-attachments/assets/025268b3-cf0f-4c84-a3be-b9c2d362591e" />
+<img width="430" height="400" alt="KamiSage - AdivinaNumero 4" src="https://github.com/user-attachments/assets/0204e1c5-2d55-4b76-8702-a4e44a2ed8f5" />
 
 ---
 
@@ -170,7 +177,7 @@ Other triggers:
 
 ## Logs
 
-`LoggerMod` logs greetings (user ID, first/last name, username) and errors from `/Holo` and the member notifications. The game also prints the secret number to stdout during play (`# Línea de depuración y prueba. Luego se puede borrar`) — **remove that line before running it publicly**, or anyone with terminal access can read the answer.
+`LoggerMod` logs greetings (user ID, first/last name, username) and errors from `/Holo` and the member notifications.
 
 > [!WARNING]
 > Logs contain user IDs and names. Review them before sharing screenshots or log files.
