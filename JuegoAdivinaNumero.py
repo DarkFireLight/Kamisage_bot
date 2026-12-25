@@ -27,7 +27,6 @@ async def fn_adivnar_empiezo(
     """
     s_firstName = update.effective_user.first_name #Nombre del que empieza el juego.
     i_numero_desconocido = fn_escoger_numero(1, 10000)
-    print(f'\nEl número selecionado es -> {i_numero_desconocido}\n')# Línea de depuración y prueba. Luego se puede borrar
     context.chat_data['unknown_number'] = i_numero_desconocido
     context.chat_data['try_counter'] = 12
     b_es_grupo = update.message.chat.type != 'private'
