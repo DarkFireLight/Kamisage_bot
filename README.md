@@ -119,7 +119,7 @@ The bot reads all of its settings from **environment variables** — nothing is 
 | Variable      | Type | Description |
 |---------------|------|-------------|
 | `BotToken`    | str  | The bot's token from [@BotFather](https://t.me/BotFather). |
-| `DaniaID`     | int  | Telegram user ID of Dania — core member and the target of `/Holo` and a core member. |
+| `DaniaID`     | int  | Telegram user ID of Dania — core member and the target of `/Holo`. |
 | `SukumeID`    | int  | Telegram user ID of Sukume — a core member. |
 | `ArthurID`    | int  | Telegram user ID of Arthur — a core member. |
 | `MelissaID`   | int  | Telegram user ID of Melissa — a core member. |
